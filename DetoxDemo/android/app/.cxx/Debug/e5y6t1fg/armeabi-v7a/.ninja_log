@@ -1,0 +1,14 @@
+# ninja log v5
+12	125	0	C:/Users/Admin/Desktop/DemoE2E/DetoxDemo/android/app/.cxx/Debug/e5y6t1fg/armeabi-v7a/CMakeFiles/cmake.verify_globs	55603f0180236544
+183	18245	7875775632245061	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/b8e9e3ab850ce1f46b6c0e37e2305024/renderer/components/safeareacontext/States.cpp.o	61bc1d2870f8f41e
+101	21791	7875775667448879	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/689316d6f78977537e1f64f0a8c18b51/components/safeareacontext/EventEmitters.cpp.o	d4a94ad4ddfa4eb9
+143	23703	7875775686052944	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/68b9bad3f1241edab74491570aea9353/source/codegen/jni/safeareacontext-generated.cpp.o	b2203a6847a67c79
+45	29319	7875775740002344	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/f702b05901b886bcc6cff3384bcc1ebb/safeareacontext/RNCSafeAreaViewState.cpp.o	b70f5c1b3459672a
+6	30349	7875775752855267	CMakeFiles/appmodules.dir/OnLoad.cpp.o	66d153c1fd4b931c
+163	31075	7875775760409743	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/689316d6f78977537e1f64f0a8c18b51/components/safeareacontext/ShadowNodes.cpp.o	a51355f3dbc03a3b
+122	33160	7875775781195985	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/b8e9e3ab850ce1f46b6c0e37e2305024/renderer/components/safeareacontext/Props.cpp.o	f86973424bca19fb
+82	35197	7875775801539645	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/73122f99c507646cc91645587494bab6/safeareacontext/ComponentDescriptors.cpp.o	b79b8a1fa96d891b
+63	35214	7875775801824213	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/f702b05901b886bcc6cff3384bcc1ebb/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	ffb6323221979d0
+35217	35601	7875775806052970	C:/Users/Admin/Desktop/DemoE2E/DetoxDemo/android/app/build/intermediates/cxx/Debug/e5y6t1fg/obj/armeabi-v7a/libreact_codegen_safeareacontext.so	b9fb484d2470901f
+24	38100	7875775830425161	CMakeFiles/appmodules.dir/C_/Users/Admin/Desktop/DemoE2E/DetoxDemo/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	93ab0313cbfae23f
+38102	38440	7875775834524785	C:/Users/Admin/Desktop/DemoE2E/DetoxDemo/android/app/build/intermediates/cxx/Debug/e5y6t1fg/obj/armeabi-v7a/libappmodules.so	3695be963b7ee904

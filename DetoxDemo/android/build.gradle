@@ -1,0 +1,36 @@
+buildscript {
+    ext {
+        // 1. SỬA: Đổi từ 36 xuống 34 để khớp với máy ảo bạn vừa cài
+        buildToolsVersion = "34.0.0"
+        minSdkVersion = 24
+        compileSdkVersion = 34
+        targetSdkVersion = 34
+        
+        ndkVersion = "27.1.12297006"
+        kotlinVersion = "2.1.20"
+    }
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.android.tools.build:gradle")
+        classpath("com.facebook.react:react-native-gradle-plugin")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
+    }
+}
+
+apply plugin: "com.facebook.react.rootproject"
+
+// 2. THÊM: Đoạn này bắt buộc để Detox hoạt động trên Android
+allprojects {
+    repositories {
+        maven {
+            // Đường dẫn trỏ tới thư viện Detox trong node_modules
+            url "$rootDir/../node_modules/detox/Detox-android"
+        }
+        mavenLocal()
+        google()
+        mavenCentral()
+    }
+}

@@ -1,0 +1,14 @@
+# ninja log v5
+20	172	0	C:/Users/Admin/Desktop/DemoE2E/DetoxDemo/android/app/.cxx/Debug/e5y6t1fg/x86/CMakeFiles/cmake.verify_globs	8cc4389988f03abe
+186	17639	7875776090278217	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c5f331164077391c7174bbfe751a63bd/jni/react/renderer/components/safeareacontext/States.cpp.o	64c72c6207f5bf23
+104	23020	7875776140750383	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/b8e9e3ab850ce1f46b6c0e37e2305024/renderer/components/safeareacontext/EventEmitters.cpp.o	5fdca86a3f5429a6
+145	24011	7875776152135730	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/3ff8c4bdcc1e57bbcf8249ccacd037f2/generated/source/codegen/jni/safeareacontext-generated.cpp.o	7d491a2fd33b7262
+7	27895	7875776193215618	CMakeFiles/appmodules.dir/OnLoad.cpp.o	78c1278df6993b95
+83	29960	7875776213758583	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c5f331164077391c7174bbfe751a63bd/jni/react/renderer/components/safeareacontext/Props.cpp.o	92da61001a572a03
+45	30635	7875776220939278	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/0eeac384af40f88ce5c0b8a46319b1e9/components/safeareacontext/RNCSafeAreaViewState.cpp.o	1e1bd70802537e6a
+167	31029	7875776224788705	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/74f272ed868f5da264abda3d27be6596/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	5ed42e3304be89f8
+125	33674	7875776251132946	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/689316d6f78977537e1f64f0a8c18b51/components/safeareacontext/ComponentDescriptors.cpp.o	3c40207fdad574d6
+64	34562	7875776260240859	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/0eeac384af40f88ce5c0b8a46319b1e9/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	cf6e15c94954c765
+34564	34950	7875776264191621	C:/Users/Admin/Desktop/DemoE2E/DetoxDemo/android/app/build/intermediates/cxx/Debug/e5y6t1fg/obj/x86/libreact_codegen_safeareacontext.so	b77ed8dc4c03942c
+26	37611	7875776290415886	CMakeFiles/appmodules.dir/C_/Users/Admin/Desktop/DemoE2E/DetoxDemo/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	495970ecc4f72a85
+37612	37921	7875776294072682	C:/Users/Admin/Desktop/DemoE2E/DetoxDemo/android/app/build/intermediates/cxx/Debug/e5y6t1fg/obj/x86/libappmodules.so	509333303fd23fb6
